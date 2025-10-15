@@ -1,0 +1,166 @@
+/* ============================================ */
+/* CSS Variables from https://01e64382-2e3d-44ee-a4df-9c3357d0b73f-hksn8je37.vercel.app */
+/* Extracted and verified by AI */
+/* ============================================ */
+
+:root {
+  /* Colors */
+  --background: #fff;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-gray-800: oklch(27.8% .033 256.848);
+  --color-red-500: oklch(63.7% .237 25.331);
+  --color-rose-100: oklch(94.1% .03 12.58);
+  --color-gray-100: #f7fafc; /* Additional gray shade */
+  --color-gray-200: #edf2f7; /* Additional gray shade */
+  
+  /* Foreground and Muted Colors */
+  --foreground: #000000e6;
+  --color-foreground: var(--foreground);
+  --muted-foreground: var(--muted-foreground); /* Missing definition needed? */
+
+  /* Blur Effects */
+  --blur-xs: 4px;
+  --blur-sm: 8px;
+  --blur-xl: 24px;
+
+  /* Typography */
+  --default-font-family: var(--font-sans);
+  --default-mono-font-family: var(--font-mono);
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-montserrat: "Montserrat", "Montserrat Fallback";
+  --font-weight-bold: 700;
+  --font-weight-semibold: 600;
+  --font-weight-medium: 500;
+
+  /* Transition Properties */
+  --default-transition-duration: .15s;
+  --default-transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+  --ease-in-out: cubic-bezier(.4, 0, .2, 1);
+  --ease-out: cubic-bezier(0, 0, .2, 1);
+
+  /* Spacing */
+  --spacing: .25rem;
+
+  /* Height Variables */
+  --height-4: var(--height-4);
+  --height-5: var(--height-5);
+  --height-6: var(--height-6);
+  --height-7: var(--height-7);
+  --height-8: var(--height-8);
+  --height-9: var(--height-9);
+  --height-10: var(--height-10);
+  --height-11: var(--height-11);
+  --height-12: var(--height-12);
+  --height-30: var(--height-30);
+  --height-90: var(--height-90);
+  --height-100: var(--height-100);
+  --height-110: var(--height-110);
+  --height-120: var(--height-120);
+  --height-130: var(--height-130);
+  --height-140: var(--height-140);
+  --height-150: var(--height-150);
+
+  /* Width Variables */
+  --width-5: var(--width-5);
+  --width-10: var(--width-10);
+  --width-15: var(--width-15);
+  --width-20: var(--width-20);
+  --width-25: var(--width-25);
+  --width-30: var(--width-30);
+  --width-40: var(--width-40);
+  --width-50: var(--width-50);
+  --width-60: var(--width-60);
+  --width-70: var(--width-70);
+  --width-80: var(--width-80);
+  --width-90: var(--width-90);
+  --width-100: var(--width-100);
+
+  /* Border Radius */
+  --radius: var(--vw-0_75);
+  --radius-lg: var(--vw-1_25);
+  --radius-xl: var(--vw-1_75);
+  --radius-full: 999px;
+
+  /* Additional Placeholder for Theme Variables */
+  --theme-border-radius: var(--radius-lg);
+  --theme-border-radius-capped: var(--radius-lg);
+  
+  /* Width Carousel Item */
+  --width-carousel-item-3: var(--width-carousel-item-3);
+  --width-carousel-item-4: var(--width-carousel-item-4);
+  --width-carousel-padding: var(--width-carousel-padding);
+  --width-carousel-padding-controls: var(--width-carousel-padding-controls);
+  --width-content-width: var(--width-content-width);
+  --width-x-padding-mask-fade: var(--width-x-padding-mask-fade);
+}
+
+/* Layer Base Styles */
+@layer base {
+  *, ::backdrop, ::after, ::before {
+    box-sizing: border-box;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-offset-width: 0px;
+    --tw-shadow: 0 0 #0000;
+
+    /* Backdrop and Transition Defaults */
+    --tw-backdrop-blur: initial;
+    --tw-backdrop-brightness: initial;
+    --tw-backdrop-contrast: initial;
+    --tw-backdrop-grayscale: initial;
+    --tw-backdrop-hue-rotate: initial;
+    --tw-backdrop-invert: initial;
+    --tw-backdrop-opacity: initial;
+    --tw-backdrop-saturate: initial;
+    --tw-backdrop-sepia: initial;
+
+    /* Drop Shadow */
+    --tw-drop-shadow: initial;
+    --tw-drop-shadow-alpha: 100%;
+    --tw-drop-shadow-color: initial;
+    --tw-drop-shadow-size: initial;
+
+    /* Gradient settings */
+    --tw-gradient-from: #0000;
+    --tw-gradient-from-position: 0%;
+    --tw-gradient-to: #0000;
+    --tw-gradient-to-position: 100%;
+    --tw-gradient-via: #0000;
+    --tw-gradient-via-position: 50%;
+  }
+}
+
+/* Layer Theme Styles */
+@layer theme {
+  :host, :root {
+    --tw-rotate-x: initial;
+    --tw-rotate-y: initial;
+    --tw-rotate-z: initial;
+    --tw-saturate: initial;
+    --tw-scale-x: 1;
+    --tw-scale-y: 1;
+    --tw-scale-z: 1;
+    --tw-sepia: initial;
+    --tw-inset-ring-color: initial;
+    --tw-inset-ring-shadow: 0 0 #0000;
+    --tw-inset-shadow: 0 0 #0000;
+    --tw-inset-shadow-alpha: 100%;
+    --tw-inset-shadow-color: initial;
+    --tw-opacity: initial;
+    --vw: clamp(.5rem, .8vw, 1rem);
+    --vw-0_25: calc(var(--vw) * .25);
+    --vw-0_5: calc(var(--vw) * .5);
+    --vw-0_625: calc(var(--vw) * .625);
+    --vw-0_75: calc(var(--vw) * .75);
+    --vw-1: calc(var(--vw) * 1);
+    --vw-1_25: calc(var(--vw) * 1.25);
+    --vw-1_5: calc(var(--vw) * 1.5);
+    --vw-1_75: calc(var(--vw) * 1.75);
+    --vw-2: calc(var(--vw) * 2);
+    --vw-2_25: calc(var(--vw) * 2.25);
+    --vw-2_5: calc(var(--vw) * 2.5);
+    --vw-2_75: calc(var(--vw) * 2.75);
+    --vw-3: calc(var(--vw) * 3);
+  }
+}
